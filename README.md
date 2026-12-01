@@ -228,7 +228,7 @@ Plan gratuito de Render: si nadie la visita en un rato se duerme, y la primera c
 | 2 | Validación, informe de calidad y cálculo del índice de esfuerzo | Hecho |
 | 3 | Cuadro de mando con mapa, series, rankings y calculadora | Hecho |
 | 4 | Modelo de clasificación, validación temporal e integración en la app | Hecho |
-| 5 | Despliegue en Render, documentación y preparación de la exposición | Desplegada; exposición en preparación |
+| 5 | Despliegue en Render, documentación y exposición | Hecho (exposición, 30 nov.) |
 
 **Siguientes pasos**: precios de oferta de alquiler (no solo contratos en vigor) para medir el esfuerzo
 de quien entra ahora en el mercado, y actualización automática trimestral.
